@@ -1,0 +1,110 @@
+🎯 Quiz Deluxe - “Descubra o Método Oculto Que Ninguém Está Falando 💥”
+🟣 Background sugerido:
+background: linear-gradient(180deg, #5E2A84 0%, #A36BD1 100%)
+
+🔸 Cores:
+
+Texto: #FFFFFF
+
+Botão: #FF6C00
+
+Texto do botão: #FFFFFF
+
+Padding ideal mobile: 24px
+
+🧠 Página Inicial:
+Título:
+Algo Está Travando Seu Corpo. Está Pronto Para Desbloquear?
+
+Descrição:
+"Responda a este quiz rápido e descubra o método oculto que está transformando vidas em silêncio — sem dietas radicais, treinos forçados ou promessas vazias. Mas atenção: o acesso é restrito e pode sair do ar a qualquer momento."
+
+Botão:
+👉 Quero desbloquear agora
+
+❓ Perguntas (em tom de hardcopy emocional):
+1. Você já tentou de tudo e mesmo assim parece que seu corpo trava, como se estivesse sabotando sua evolução?
+
+Sim, e é desesperador
+
+Sim, e já me fez desistir algumas vezes
+
+Sim, mas ainda quero virar o jogo
+
+2. Você sente inchaço, cansaço, retenção… como se seu corpo estivesse preso numa armadilha invisível?
+
+Sim, isso me acompanha todos os dias
+
+Sim, e me atrapalha até nas tarefas simples
+
+Sim, e sinto que tem algo mais por trás disso
+
+3. Qual dessas frases mais representa o que você quer agora?
+
+Quero voltar a me sentir bem comigo
+
+Quero desbloquear meu potencial de dentro pra fora
+
+Quero parar de me sabotar e começar minha transformação
+
+4. Se amanhã você acordasse com mais energia, menos fome, e já notasse seu corpo mudando… como reagiria?
+
+Seria o empurrão que eu precisava
+
+Me sentiria vivo de novo
+
+Faria o possível para manter essa mudança
+
+5. E se eu te dissesse que existe um protocolo natural, oculto, que está secando o corpo de pessoas que ninguém mais acreditava?
+
+Já quero descobrir como
+
+Isso é tudo que venho procurando
+
+Me mostra agora, sem enrolação
+
+6. Imagine seu reflexo no espelho daqui 4 semanas: medidas reduzidas, autoestima restaurada, mais leveza… o que isso significaria pra você?
+
+Que ainda existe esperança
+
+Que vale a pena tentar de novo
+
+Que agora eu vou até o fim
+
+7. Você deseja receber agora uma análise personalizada + acesso ao protocolo oculto que já está mudando vidas silenciosamente?
+
+Sim! Antes que tirem do ar
+
+Sim! Estou pronto pra começar
+
+Sim! Preciso disso pra ontem
+
+. Você concorda que só deve ter acesso quem realmente vai seguir com seriedade e AGARRAR essa oportunidade exclusiva?
+
+Concordo. Estou aqui pra transformar
+
+Sim, vou me comprometer de verdade
+
+Eu mereço esse recomeço
+
+🎥 Resultado / Página Final
+Título:
+⚠️ Sua Chance Está Aqui. E Vai Desbloquear em Instantes…
+
+Descrição:
+"O vídeo abaixo revela os bastidores do protocolo oculto. Assista com atenção. O botão será liberado em 75 segundos. Após isso, você falará com um atendente exclusivo e poderá garantir sua vaga."
+
+Vídeo:
+https://www.youtube.com/watch?v=BQNLK85bgpY
+→ autoplay ativado
+
+Botão (após 75 segundos):
+🔓 Liberar meu acesso agora! 🚀
+→ Link WhatsApp com mensagem personalizada:
+
+perl
+Copy
+Edit
+https://wa.me/5585981017548?text=Ol%C3%A1%2C%20quero%20come%C3%A7ar%20minha%20transforma%C3%A7%C3%A3o%20agora%21
+Mensagem exibida ao liberar botão:
+Parabéns por desbloquear o acesso! Fale aqui com um atendente exclusivo para começar sua transformação agora. RESTAM 6 VAGAS!
